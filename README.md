@@ -54,3 +54,39 @@ Configure API keys in your local `.env` file using `.env.example` as a reference
 ## Repository Structure
 
 Projects and exercises are organized independently based on their topics and requirements.
+
+
+## Running the Streamlit Application
+
+Follow these steps to run the Streamlit application locally.
+
+1. Open PowerShell or the VS Code terminal.
+2. Navigate to the project root directory:
+
+   ```powershell
+   cd C:\Users\****\****\LLMEngineeringWorks
+   ```
+
+3. Activate the virtual environment:
+
+   ```powershell
+   .\.venv\Scripts\Activate.ps1
+   ```
+
+4. Install the required dependencies (if not already installed):
+
+   ```powershell
+   pip install -r requirements.txt
+   ```
+
+5. Make sure your `.env` file is configured with the required API keys.
+
+6. Start the Streamlit application:
+
+   ```powershell
+   python -m streamlit run First/app.py
+   ```
+
+7. Streamlit will open the application in your default browser. If it doesn't, open the local URL displayed in the terminal (usually `http://localhost:8501`).
+
+To stop the application, press `Ctrl + C` in the terminal.
